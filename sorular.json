@@ -32,6 +32,127 @@
       "q": "Nobel Kimya Ödülü'nü kazanan Türk bilim insanı kimdir?",
       "opts": ["Cahit Arf", "Feza Gürsey", "Aziz Sancar", "Oktay Sinanoğlu"],
       "ans": 2
+    },
+        {
+      "id": "tr-003",
+      "tier": 1,
+      "cat": "GENEL KÜLTÜR",
+      "q": "Bir yılda kaç ay vardır?",
+      "opts": ["10", "11", "12", "13"],
+      "ans": 2
+    },
+    {
+      "id": "tr-004",
+      "tier": 1,
+      "cat": "SPOR",
+      "q": "Futbol maçında normal oyun süresi kaç dakikadır?",
+      "opts": ["60", "75", "90", "100"],
+      "ans": 2
+    },
+    {
+      "id": "tr-005",
+      "tier": 1,
+      "cat": "COĞRAFYA",
+      "q": "Dünyanın en büyük okyanusu hangisidir?",
+      "opts": ["Hint Okyanusu", "Atlas Okyanusu", "Büyük (Pasifik) Okyanus", "Arktik Okyanusu"],
+      "ans": 2
+    },
+    {
+      "id": "tr-006",
+      "tier": 1,
+      "cat": "BİLİM",
+      "q": "İnsan vücudunda kanı pompalayan organ hangisidir?",
+      "opts": ["Akciğer", "Karaciğer", "Kalp", "Böbrek"],
+      "ans": 2
+    },
+    {
+      "id": "tr-007",
+      "tier": 1,
+      "cat": "KÜLTÜR",
+      "q": "Türk bayrağında hangi şekiller bulunur?",
+      "opts": ["Güneş ve yıldız", "Ay ve yıldız", "Hilal ve güneş", "Yıldız ve kalkan"],
+      "ans": 1
+    },
+    {
+      "id": "tr-008",
+      "tier": 2,
+      "cat": "TARİH",
+      "q": "Türkiye Cumhuriyeti'nde soyadı kanunu hangi yıl kabul edilmiştir?",
+      "opts": ["1926", "1930", "1934", "1938"],
+      "ans": 2
+    },
+    {
+      "id": "tr-009",
+      "tier": 2,
+      "cat": "COĞRAFYA",
+      "q": "Van Gölü hangi coğrafi bölgemizdedir?",
+      "opts": ["Doğu Anadolu", "İç Anadolu", "Güneydoğu Anadolu", "Karadeniz"],
+      "ans": 0
+    },
+    {
+      "id": "tr-010",
+      "tier": 2,
+      "cat": "EDEBİYAT",
+      "q": "Çalıkuşu romanının yazarı kimdir?",
+      "opts": ["Halide Edib Adıvar", "Reşat Nuri Güntekin", "Yakup Kadri Karaosmanoğlu", "Sabahattin Ali"],
+      "ans": 1
+    },
+    {
+      "id": "tr-011",
+      "tier": 2,
+      "cat": "BİLİM",
+      "q": "Periyodik tabloda 'Au' sembolü hangi elemente aittir?",
+      "opts": ["Gümüş", "Alüminyum", "Altın", "Argon"],
+      "ans": 2
+    },
+    {
+      "id": "tr-012",
+      "tier": 2,
+      "cat": "MATEMATİK",
+      "q": "Bir üçgenin iç açıları toplamı kaç derecedir?",
+      "opts": ["90", "180", "270", "360"],
+      "ans": 1
+    },
+    {
+      "id": "tr-013",
+      "tier": 3,
+      "cat": "TARİH",
+      "q": "Anadolu'da kurulan ilk Türk beyliği hangisidir?",
+      "opts": ["Artuklular", "Saltuklular", "Danişmentliler", "Mengücekliler"],
+      "ans": 1
+    },
+    {
+      "id": "tr-014",
+      "tier": 3,
+      "cat": "COĞRAFYA",
+      "q": "Dünyada en fazla ülkeye sınırı olan ülke hangisidir?",
+      "opts": ["Rusya", "Çin", "Brezilya", "Almanya"],
+      "ans": 1
+    },
+    {
+      "id": "tr-015",
+      "tier": 3,
+      "cat": "BİLİM",
+      "q": "Işık yılı hangi büyüklüğü ölçmek için kullanılır?",
+      "opts": ["Zaman", "Hız", "Mesafe", "Kütle"],
+      "ans": 2
+    },
+    {
+      "id": "tr-016",
+      "tier": 3,
+      "cat": "EDEBİYAT",
+      "q": "Divan-ı Lügat-it-Türk hangi yüzyılda kaleme alınmıştır?",
+      "opts": ["9. yüzyıl", "11. yüzyıl", "13. yüzyıl", "15. yüzyıl"],
+      "ans": 1
+    },
+    {
+      "id": "tr-017",
+      "tier": 3,
+      "cat": "GENEL KÜLTÜR",
+      "q": "Satrançta oyunun başında her oyuncunun kaç piyonu bulunur?",
+      "opts": ["6", "8", "10", "12"],
+      "ans": 1
     }
+
   ]
 }
