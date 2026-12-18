@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "tr-001",
+      "tier": 1,
+      "cat": "GENEL KÜLTÜR",
+      "q": "Güneş sistemindeki en büyük gezegen hangisidir?",
+      "opts": ["Satürn", "Jüpiter", "Mars", "Venüs"],
+      "ans": 1
+    },
+    {
+      "id": "tr-002",
+      "tier": 1,
+      "cat": "COĞRAFYA",
+      "q": "Türkiye'nin başkenti neresidir?",
+      "opts": ["İstanbul", "Ankara", "İzmir", "Bursa"],
+      "ans": 1
+    },
+    {
+      "id": "tr-003",
+      "tier": 2,
+      "cat": "TARİH",
+      "q": "İstanbul hangi yıl fethedilmiştir?",
+      "opts": ["1299", "1389", "1453", "1517"],
+      "ans": 2
+    },
+    {
+      "id": "tr-004",
+      "tier": 3,
+      "cat": "BİLİM",
+      "q": "Nobel Kimya Ödülü'nü kazanan Türk bilim insanı kimdir?",
+      "opts": ["Cahit Arf", "Feza Gürsey", "Aziz Sancar", "Oktay Sinanoğlu"],
+      "ans": 2
+    }
+  ]
+}
